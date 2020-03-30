@@ -4,7 +4,7 @@
   - FR1.2: The SmartCar shall be able to turn right
   - FR1.3: The SmartCar shall be able to move forward
   - FR1.4: The SmartCar shall be able to move backward
-  - FR1.5: The SmartCar shall be able to stop movement
+  - FR1.5: The SmartCar shall be able to stop moving
   - FR1.6: The SmartCar shall be able to change velocity
 
 ## Non-Functional Requirements 
