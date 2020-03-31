@@ -4,12 +4,13 @@
 
 ### Team Members:
 
-* Ella
-* Sandra
-* Eemil
-* Samuel
-* Chris
-* Krasen
+- Ella Alklid - guslarcaan@student.gu.se - Developer/Coordinator
+- Sandra Smoler Eisenberg - gussmosa@student.gu.se - Developer/Administrator
+- Samuel Gunnarsson - gusgunsah@student.gu.se - Developer/HR-manager/Sponsor 
+- Chrysostomos Tsagkidis - gustsach@student.gu.se - Developer
+- Eemil Jeskanen - gusjesee@student.gu.se - Developer
+- Krasen Parvanov - gusparkr@student.gu.se - Developer/Tester
+
 
 ### Features: 
 
