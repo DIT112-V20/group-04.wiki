@@ -3,4 +3,4 @@
 - FR2: When an established wifi connection is lost, the Android application shall notify the user
 
 ## Non-Functional Requirements 
-- NFR1: The sound feedback shall be clear and concise
+- NFR1: The feedback shall be clear and concise
