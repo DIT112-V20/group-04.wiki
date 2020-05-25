@@ -22,5 +22,10 @@
 * Android Application User Interface 
 * Speech recognition
 * Sound/voice feedback 
+* Continuous Integration
+* Documentation
+
+
+
 
 
