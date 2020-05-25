@@ -2,5 +2,7 @@
 - FR1: The SmartCar shall be able to identify an obstacle
   - FR1.1: The SmartCar shall start breaking at a 30 cm distance from the obstacle until fully stopped 
 - FR2: The SmartCar shall be able to move forward
+- FR3: The SmartCar shall allow the user to navigate the car away from an obstacle
+
 ## Non-Functional Requirements 
 - NFR1: Obstacle avoidance shall have highest priority when conflicting processes are detected
