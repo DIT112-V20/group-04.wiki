@@ -1,5 +1,5 @@
 ## Description
-This feature makes movement of the car possible. The car is able to move in different directions with variations on angle and velocity.
+This feature assures that the SmartCar can be manually controlled by the user. The car is able to move in different directions with variations in angle and velocity.
 
 ## Functional Requirements 
 - FR1: The end-user shall be able to control the SmartCar
