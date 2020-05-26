@@ -1,5 +1,5 @@
 ## Description
-For this project Travis CI framework is used. By applying the principles below the codebase will be kept in good condition which will add quality to the product
+The project implements Continuous Integration by utilizing the Travis CI framework. By applying the principles below the codebase will be kept in good condition. This assures the quality of the product.
 
 ## Quality Assurance 
 - Refactor the codebase so it follows the SOLID principles
