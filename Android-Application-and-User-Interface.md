@@ -13,4 +13,4 @@ The Android Application and User Interface feature is implemented in order to pr
 - NFR2: The user interface shall follow established Android application design patterns
 
 ## Example
-The user opens the app. The user selects a Smartcar and changes the name of the Smartcar. The user exits the app and re-enters it. The user connects to the same SmartCar which displays the new name. The user proceeds to navigate the user interface with ease.
+A medical professional opens the HealthRover app. The medical professional selects a Smartcar from the list and changes the name of the Smartcar. The medical professional exits the app and re-enters it. The medical professional connects to the same SmartCar which displays the new name. The medical professional proceeds to navigate the user interface with ease.
