@@ -22,7 +22,7 @@
 * [Speech Recognition](https://github.com/DIT112-V20/group-04/wiki/Speech-Recognition)
 * [Feedback](https://github.com/DIT112-V20/group-04/wiki/Feedback)
 * [Continuous Integration & Quality Assurance](https://github.com/DIT112-V20/group-04/wiki/Continuous-Integration-and-Quality-Assurance)
-* Documentation
+* [Documentation](https://github.com/DIT112-V20/group-04/wiki/Documentation)
 
 
 
