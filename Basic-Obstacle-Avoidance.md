@@ -1,5 +1,5 @@
 ## Description
-This feature has the purpose to help the user to avoid obstacles. These requirements is written for a smartcar that has one sensor in the front. When sensor is triggered the car shall stop and the user is able to steer away from the obstacle.
+The Basic Obstacle Avoidance is implemented with the purpose of helping the user avoid obstacles while driving the SmartCar. These requirements are written for a SmartCar that utilizes one sensor in the front. When the sensor is triggered the SmarCar will stop and the user is then able to steer away from the obstacle or find an alternative route.
 
 ## Functional Requirements 
 - FR1: The SmartCar shall be able to identify an obstacle
