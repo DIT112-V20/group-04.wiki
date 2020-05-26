@@ -1,3 +1,7 @@
+## Description
+
+The Android Application and User Interface feature is implemented in order to provide a user-friendly way for the user to interact with the system. The purpose is to make using the application, and thus the system, a satisfying experience for the user. The application also allows for the user to customize some parts of the system in order to further adapt the system to each customer's user case.
+
 ## Functional Requirements 
 - FR1: The end-user shall be able to control the SmartCar through the Android application
 - FR2: The Android application shall provide a graphical user interface
