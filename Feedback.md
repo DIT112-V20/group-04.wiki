@@ -1,5 +1,5 @@
 ## Description
-This feature handles feedback that is provided from the SmartCar that the end-user will be able to receive and understand.
+This feature provides feedback from the application to the user during connection to-/ or steering of the SmartCar. The intent is to make events clear to the end-user, without having to view the screen.
 
 ## Functional Requirements
 - FR1: Once an obstacle is detected, the Android application shall notify the user.
