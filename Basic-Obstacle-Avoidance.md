@@ -12,4 +12,4 @@ The Basic Obstacle Avoidance is implemented with the purpose of helping the user
 
 ## Example
 
-The user steers the SmartCar towards an obstacle. The sensor detects the obstacle. The SmartCar starts breaking 30 cm away from the obstacle and stops. The user steers the SmartCar in reverse and is then able to continue navigating the SmartCar.
+The user steers the SmartCar towards an obstacle. The sensor detects the obstacle. The SmartCar starts breaking 30 cm away from the obstacle and stops. The user tries to steer the SmartCar forwards, but the SmartCar remains motionless. The user steers the SmartCar in reverse and is then able to continue navigating the SmartCar.
