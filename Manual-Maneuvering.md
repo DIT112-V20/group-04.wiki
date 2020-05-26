@@ -1,3 +1,6 @@
+## Description
+This feature makes movement of the car possible. The car is able to move in different directions with variations on angle and velocity.
+
 ## Functional Requirements 
 - FR1: The end-user shall be able to control the SmartCar
   - FR1.1: The SmartCar shall be able to turn left on command.
