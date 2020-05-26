@@ -1,5 +1,4 @@
 ## Description
-
 The Android Application and User Interface feature is implemented in order to provide a user-friendly way for the user to interact with the system. The purpose is to make using the application, and thus the system, a satisfying experience for the user. The application also allows for the user to customize some parts of the system in order to further adapt the system to each customer's use case.
 
 ## Functional Requirements 
@@ -12,3 +11,6 @@ The Android Application and User Interface feature is implemented in order to pr
 ## Non-Functional Requirements 
 - NFR1: The minimum supported Android SDK API version shall be 21(Lollipop)
 - NFR2: The user interface shall follow established Android application design patterns
+
+## Example
+The user opens the app. The user selects a Smartcar and changes the name of the Smartcar. The user exits the app and re-enters it. The user connects to the same SmartCar which displays the new name. The user proceeds to navigate the user interface with ease.
