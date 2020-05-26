@@ -1,3 +1,6 @@
+## Description
+This feature has the purpose to let the user connect to a smartcar. When connected the application can send commands to the smartcar and also receive output.
+
 ## Functional Requirements 
 - FR1: The Android application shall be able to establish a connection to the SmartCar
 - FR1.2: The connection shall be establish by using local domain names 
