@@ -14,3 +14,6 @@ This feature assures that the SmartCar can be manually controlled by the user. T
 - NFR1: The SmartCar shall turn gradually.
 - NFR2: The SmartCar shall accelerate gradually.
 - NFR3: The SmartCar shall decelerate gradually.
+
+## Example
+A medical professional gently drags the joystick forwards and the SmartCar slowly drives forward. The medical professional drags the joystick all the way to the edge in the same direction, and the SmartCar speeds up. The medical professional drags the joystick 45 degrees to the right, and the SmartCar turns to the right with the same angle. The medical professional releases the joystick, and the SmartCar stops.
