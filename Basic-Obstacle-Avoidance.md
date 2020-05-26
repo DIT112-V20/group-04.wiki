@@ -9,3 +9,7 @@ The Basic Obstacle Avoidance is implemented with the purpose of helping the user
 
 ## Non-Functional Requirements 
 - NFR1: Obstacle avoidance shall have highest priority when conflicting processes are detected
+
+## Example
+
+The user steers the SmartCar towards an obstacle. The sensor detects the obstacle. The SmartCar starts breaking 30 cm away from the obstacle and stops. The user steers the SmartCar in reverse and is then able to continue navigating the SmartCar.
