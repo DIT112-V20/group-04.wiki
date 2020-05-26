@@ -1,3 +1,7 @@
+## Description
+
+This feature is a part of the project repository and not a feature included in the project's software/hardware. The documentation exists in order to facilitate understanding of the project's purpose and content. The documentation consists of a Readme-file, Wiki Pages and a Demo Video.
+
 ## Documentation Requirements
 
 * The repository shall provide a Readme-file
