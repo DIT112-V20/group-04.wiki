@@ -9,4 +9,4 @@ This feature provides feedback from the application to the user during connectio
 - NFR1: The feedback shall be clear and concise
 
 ## Example
-The user tries to connect to a SmartCar. The phone vibrates and outputs a voice feedback saying "Can not connect to SmartCar". The user turns on the wifi of the phone and tries to connect to the SmartCar again. The phone vibrates and outputs a voice feedback saying "Connected to SmartCar". The user enters manual control and starts steering the SmartCar forwards. The sensor of the SmartCar detects an obstacle. The phone vibrates and outputs a voice feedback saying "Obstacle detected".
+The user tries to connect to a SmartCar. The phone vibrates and outputs a voice feedback saying "Can not connect to SmartCar". The user turns on the wifi of the phone and tries to connect to the SmartCar again. The phone vibrates and outputs a voice feedback saying "Connected to SmartCar". The application enters manual control and the user starts steering the SmartCar forwards. The sensor of the SmartCar detects an obstacle. The phone vibrates and outputs a voice feedback saying "Obstacle detected".
