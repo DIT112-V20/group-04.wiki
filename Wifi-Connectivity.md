@@ -1,5 +1,5 @@
 ## Description
-This feature has the purpose to let the user connect to a smartcar. When connected the application can send commands to the smartcar and also receive output.
+The purpose of the Wifi Connectivity feature is to let the user connect to a SmartCar over wi-fi. When a connection is established the application can send commands to the SmartCar and receive output.
 
 ## Functional Requirements 
 - FR1: The Android application shall be able to establish a connection to the SmartCar
