@@ -2,16 +2,6 @@
 
 ## Welcome to the wiki!
 
-### Team Members:
-
-- Ella Alklid - Developer/Coordinator
-- Sandra Smoler Eisenberg - Developer/Administrator
-- Samuel Gunnarsson - Developer/HR-manager/Sponsor 
-- Chrysostomos Tsagkidis - Developer
-- Eemil Jeskanen - Developer
-- Krasen Parvanov - Developer/Tester
-
-
 ### Features: 
 
 * [Basic Obstacle Avoidance](https://github.com/DIT112-V20/group-04/wiki/Basic-Obstacle-Avoidance) 
@@ -25,6 +15,14 @@
 * [Documentation](https://github.com/DIT112-V20/group-04/wiki/Documentation)
 
 
+### Team Members:
+
+- Ella Alklid - Developer/Coordinator
+- Sandra Smoler Eisenberg - Developer/Administrator
+- Samuel Gunnarsson - Developer/HR-manager/Sponsor 
+- Chrysostomos Tsagkidis - Developer
+- Eemil Jeskanen - Developer
+- Krasen Parvanov - Developer/Tester
 
 
 
