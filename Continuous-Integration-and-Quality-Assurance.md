@@ -10,4 +10,7 @@ The project implements manual and automated continues testing to assure the high
 - Introduce a Travis CI framework to the project
 - Use Travis CI to verify the builds on each pull request
 - Introduce automated test for the main use cases of the application
+- integrate Codecov automated coverage and complexity report with Travis-CI
 
+## Example
+The development team uses automated tests to run regression tests and to verify the base functionality of the system. By applying established coding principles and design patterns the development team increases the reuse of modules and makes maintainability easier. The code reviews are much easier since the Travis-CI runs the tests and confirms that the new code does not affect existing features. The Codecov report gives the development team a clear overview of the modules and complexity.
