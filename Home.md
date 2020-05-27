@@ -17,12 +17,12 @@
 
 ### Team Members:
 
-- Ella Alklid - Developer/Coordinator
-- Sandra Smoler Eisenberg - Developer/Administrator
-- Samuel Gunnarsson - Developer/HR-manager/Sponsor 
+- Ella Alklid - Developer
+- Sandra Smoler Eisenberg - Developer
+- Samuel Gunnarsson - Developer
 - Chrysostomos Tsagkidis - Developer
 - Eemil Jeskanen - Developer
-- Krasen Parvanov - Developer/Tester
+- Krasen Parvanov - Developer
 
 
 
